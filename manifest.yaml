@@ -51,7 +51,19 @@ repos:
     include:
     - cruft
 - name: home-assistant-config
+- name: home-assistant-canvas
+  checks:
+    include:
+    - cruft
 - name: home-assistant-datasets
+  checks:
+    include:
+    - cruft
+- name: home-assistant-dri-eaz
+  checks:
+    include:
+    - cruft
+- name: home-assistant-laya
   checks:
     include:
     - cruft
@@ -64,6 +76,10 @@ repos:
     include:
     - cruft
 - name: home-assistant-ring-keypad
+  checks:
+    include:
+    - cruft
+- name: home-assistant-typesafe
   checks:
     include:
     - cruft
@@ -112,8 +128,10 @@ ignored_repos:
 
 # Tutorials, Development Playgrounds & Devcontainers
 - name: karpathy-guides
+- name: ml-papers
 - name: esphome-projects
 - name: devcontainer-cuda
+- name: devcontainer-features
 - name: devpod-workspaces
 
 # Legacy / Archived iOS & Networking Tools
